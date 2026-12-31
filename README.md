@@ -1,34 +1,43 @@
-## A little bit about me
+## Hi, I'm Rakan Naji 
 
-🎓 &nbsp;I'm currently working towards becoming a full backend developer.\
-🌱 &nbsp;I'm on track with learning more about Java, SQL, Spring Boot and Software Design.\
-✍️ &nbsp;Completed so far: Java fundamentals, OOP and Data Structures & Algorithms.\
-✉️ &nbsp;You can drop me an email at xzzzzzzzzzzzz1234@gmail.com with a subject containing "GitHub: ..."! It will be a pleasure to talk with you!.
-
----
-
-<p  align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RakanNaji-code&theme=default" alt="github stats"></br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RakanNaji-code&theme=default">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RakanNaji-code&theme=default"></br></p>
-
-NOTE: This does not indicate my skill level or language proficiency, it's merely a GitHub metric of which languages I have the most code of on GitHub.
+🎓 &nbsp;Second-year Informatics Engineering student in Damascus (Class of 2030).\
+🎯 &nbsp;My goal is to become a Full Stack Developer and AI Engineer.\
+🌱 &nbsp;Currently learning more about Java, SQL, Spring Boot and Software Design.\
+🤖 &nbsp;I use AI tools to support my learning and work.\
+💼 &nbsp;Looking for an internship where I can build real projects and learn from experienced developers.\
+✉️ &nbsp;Email me at rakannaji.dev.2007@gmail.com with a subject containing "GitHub: ...". It will be a pleasure to talk with you!
 
 ---
 
-## Latest achievements
+## Skills
 
-- ✅ Java fundamentals
-- ✅ Object-Oriented Programming (OOP)
-- ✅ Data Structures & Algorithms
-- ⏳ Git & GitHub (in progress)
+`Java` · `OOP` · `Data Structures & Algorithms` · `SQL` · `Git` · `GitHub`
 
 ---
 
-## Links
+## Certificates
+
+- 📜 **Professional Network Technician Training**, IZONE Solutions (Oct – Nov 2026)\
+  25-hour intensive training: network infrastructure, switching, routing, network services, security and troubleshooting.
+
+---
+
+## GitHub Stats
 
 <p align="center">
-  <a href="mailto:xzzzzzzzzzzzz1234@gmail.com"><img src="https://img.icons8.com/color/32/000000/gmail.png" alt="email"/></a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RakanNaji-code&theme=default" alt="GitHub profile details"><br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RakanNaji-code&theme=default" alt="Repositories per language">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RakanNaji-code&theme=default" alt="Most committed languages">
+</p>
+
+*Note: These are GitHub metrics about the code in my repositories, not a measure of my skill level.*
+
+---
+
+## Contact
+
+<p align="center">
+  <a href="mailto:xzzzzzzzzzzzz1234@gmail.com"><img src="https://img.icons8.com/color/32/000000/gmail.png" alt="Email"></a>
 </p>
 
 ---
@@ -37,18 +46,10 @@ NOTE: This does not indicate my skill level or language proficiency, it's merely
 
 ## نبذة عني
 
-🎓 &nbsp;أعمل حالياً على أن أصبح مطوّر Backend متكاملاً.\
-🌱 &nbsp;أتعلّم المزيد عن Java وSQL وSpring Boot وتصميم البرمجيات.\
-✍️ &nbsp;أنجزت حتى الآن: أساسيات Java وOOP وهياكل البيانات والخوارزميات.\
-✉️ &nbsp;راسلني على xzzzzzzzzzzzz1234@gmail.com ويحتوي عنوان الرسالة على "GitHub: ..."، وسيسعدني التواصل معك!
-
----
-
-## آخر الإنجازات
-
-- ✅ أساسيات Java
-- ✅ البرمجة كائنية التوجه (OOP)
-- ✅ هياكل البيانات والخوارزميات
-- ⏳ Git وGitHub (قيد التعلّم)
+🎓 &nbsp;طالب هندسة معلوماتية في دمشق، السنة الثانية (دفعة 2030).\
+🎯 &nbsp;هدفي أن أصبح مطوّر Full Stack ومهندس ذكاء اصطناعي.\
+🌱 &nbsp;أتعلّم حالياً المزيد عن Java وSQL وSpring Boot وتصميم البرمجيات.\
+🤖 &nbsp;أستخدم أدوات الذكاء الاصطناعي لدعم تعلّمي وعملي.\
+💼 &nbsp;أبحث عن تدريب أبني فيه مشاريع حقيقية وأتعلّم من مطوّرين ذوي خبرة.
 
 </div>
