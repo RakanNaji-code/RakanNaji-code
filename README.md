@@ -1,6 +1,6 @@
 ## Hi, I'm Rakan Naji 
 
-🎓 &nbsp;Second-year Informatics Engineering student in Damascus (Class of 2030).\
+🎓 &nbsp;Second-year Informatics Engineering student in Damascus (Class of 2025).\
 🎯 &nbsp;My goal is to become a Full Stack Developer and AI Engineer.\
 🌱 &nbsp;Currently learning more about Java, SQL, Spring Boot and Software Design.\
 🤖 &nbsp;I use AI tools to support my learning and work.\
